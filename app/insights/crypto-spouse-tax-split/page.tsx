@@ -97,7 +97,7 @@ export default function ArticleCryptoSpouseTaxSplit() {
         <section>
           <h2 className="text-2xl font-bold mb-4">① 기본공제는 '사람'당 적용된다</h2>
           <p className="leading-relaxed mb-4">
-            2027년부터 시행되는 가상자산 양도소득세에는 연간 <strong>250만원 기본공제</strong>가 있습니다.
+            2029년부터 시행되는 가상자산 양도소득세에는 연간 <strong>250만원 기본공제</strong>가 있습니다.
             이 공제는 세대 합산이 아니라 <strong>납세자 1인당 적용</strong>됩니다.
             즉, 부부가 각자의 계좌에서 각각 코인을 매도하면 두 사람 모두 250만원 공제를 받을 수 있습니다.
           </p>
@@ -282,7 +282,7 @@ export default function ArticleCryptoSpouseTaxSplit() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           개인 상황에 따라 절세 효과와 주의사항이 달라질 수 있으므로 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

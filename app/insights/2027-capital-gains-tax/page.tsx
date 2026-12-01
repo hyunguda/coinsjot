@@ -3,15 +3,15 @@ import Link from "next/link";
 import { formatDate } from "@/lib/insights";
 
 export const metadata: Metadata = {
-  title: "2027년 가상자산 양도소득세 완벽 정리 | 코인 인사이트",
+  title: "2029년 가상자산 양도소득세 완벽 정리 | 코인 인사이트",
   description:
-    "두 번의 연기 끝에 2027년 1월부터 시행되는 가상자산 양도소득세. 세율·기본공제·의제취득가액 특례까지 핵심만 정리했습니다.",
+    "두 번의 연기 끝에 2029년 1월부터 시행되는 가상자산 양도소득세. 세율·기본공제·의제취득가액 특례까지 핵심만 정리했습니다.",
   keywords:
-    "가상자산 양도소득세, 코인 세금 2027, 의제취득가액, 가상화폐 세율, 기본공제",
+    "가상자산 양도소득세, 코인 세금 2029, 의제취득가액, 가상화폐 세율, 기본공제",
   openGraph: {
-    title: "2027년 가상자산 양도소득세 완벽 정리",
+    title: "2029년 가상자산 양도소득세 완벽 정리",
     description:
-      "두 번의 연기 끝에 2027년 1월부터 시행되는 가상자산 양도소득세. 세율·기본공제·의제취득가액 특례까지 핵심만 정리했습니다.",
+      "두 번의 연기 끝에 2029년 1월부터 시행되는 가상자산 양도소득세. 세율·기본공제·의제취득가액 특례까지 핵심만 정리했습니다.",
     type: "article",
   },
   alternates: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 const ARTICLE = {
-  title: "2027년 가상자산 양도소득세 완벽 정리",
+  title: "2029년 가상자산 양도소득세 완벽 정리",
   date: "2026-09-06",
   category: "세금",
 };
@@ -49,8 +49,8 @@ export default function Article2027CapitalGainsTax() {
           {ARTICLE.title}
         </h1>
         <p className="text-gray-500 text-lg leading-relaxed">
-          두 번의 연기 끝에 2027년 1월부터 시행되는 가상자산 양도소득세. 세율·기본공제·의제취득가액
-          특례까지 핵심만 정리했습니다.
+          세 번의 연기 뒤 네 번째 유예안이 국회 재경위를 통과했습니다(2026년 11월 30일). 본회의를 넘으면 2029년 1월부터
+          시행되는 가상자산 소득세. 세율·기본공제·손실 이월공제·의제취득가액 특례까지 핵심만 정리했습니다.
         </p>
       </header>
 
@@ -58,10 +58,11 @@ export default function Article2027CapitalGainsTax() {
       <article className="space-y-10 text-gray-800">
 
         <section>
-          <h2 className="text-2xl font-bold mb-4">드디어 2027년부터 시작됩니다</h2>
+          <h2 className="text-2xl font-bold mb-4">시행이 2029년으로 2년 더 미뤄졌습니다</h2>
           <p className="leading-relaxed mb-4">
-            가상자산 양도소득세는 당초 2022년 도입 예정이었지만 두 차례 연기를 거쳐 2027년 1월 1일부터
-            본격 시행됩니다. 비트코인, 이더리움 등 가상자산을 보유하고 있다면 이제 세금 신고를 피할 수
+            가상자산 과세는 당초 2022년 도입 예정이었지만 2023년, 2025년, 2027년으로 세 차례 연기됐고,
+            2026년 11월 30일 국회 재경위가 시행일을 2029년 1월 1일로 늦추는 소득세법 개정안을 의결했습니다
+            (본회의 의결·공포 전). 확정되면 2029년 1월 1일부터 본격 시행됩니다. 비트코인, 이더리움 등 가상자산을 보유하고 있다면 이제 세금 신고를 피할 수
             없습니다.
           </p>
           <p className="leading-relaxed">
@@ -83,7 +84,7 @@ export default function Article2027CapitalGainsTax() {
               <tbody className="divide-y divide-gray-100">
                 <tr>
                   <td className="px-4 py-3 font-medium">시행일</td>
-                  <td className="px-4 py-3">2027년 1월 1일</td>
+                  <td className="px-4 py-3">2029년 1월 1일</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">세율</td>
@@ -134,19 +135,19 @@ export default function Article2027CapitalGainsTax() {
         <section>
           <h2 className="text-2xl font-bold mb-4">의제취득가액 특례 — 핵심 절세 포인트</h2>
           <p className="leading-relaxed mb-4">
-            2026년 12월 31일 이전부터 가상자산을 보유하고 있었다면 <strong>의제취득가액 특례</strong>를
+            2028년 12월 31일 이전부터 가상자산을 보유하고 있었다면 <strong>의제취득가액 특례</strong>를
             반드시 확인해야 합니다.
           </p>
           <p className="leading-relaxed mb-4">
             핵심은 단순합니다. 취득가액을 <strong>실제 매수금액</strong>과{" "}
-            <strong>2026년 12월 31일 시가</strong> 중 <strong>높은 쪽</strong>으로 선택할 수 있습니다.
+            <strong>2028년 12월 31일 시가</strong> 중 <strong>높은 쪽</strong>으로 선택할 수 있습니다.
             장기 보유자일수록 이 특례의 절세 효과가 큽니다.
           </p>
           <div className="bg-green-50 border border-green-200 rounded-xl p-5 mb-4">
             <p className="font-semibold text-green-900 mb-3">절세 효과 예시</p>
             <ul className="space-y-1 text-sm text-green-800">
               <li>· 실제 매수가: 1,000만원</li>
-              <li>· 2026년 12월 31일 시가: 5,000만원 <span className="font-semibold">← 이쪽이 높으니 이걸 취득가로 인정</span></li>
+              <li>· 2028년 12월 31일 시가: 5,000만원 <span className="font-semibold">← 이쪽이 높으니 이걸 취득가로 인정</span></li>
               <li>· 나중에 7,000만원에 매도 시</li>
             </ul>
             <div className="mt-3 grid grid-cols-2 gap-3 text-sm">
@@ -193,7 +194,7 @@ export default function Article2027CapitalGainsTax() {
               },
               {
                 num: "02",
-                title: "2026년 12월 31일 시가 증빙 준비",
+                title: "2028년 12월 31일 시가 증빙 준비",
                 desc: "의제취득가액 특례를 쓰려면 해당 날짜의 시가 증빙이 필요합니다. 날이 되면 스크린샷을 찍어두거나 기록기를 활용하세요.",
               },
               {

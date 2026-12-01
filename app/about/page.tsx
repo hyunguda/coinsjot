@@ -50,8 +50,8 @@ export default function AboutPage() {
                 <li>세율·공제·계산 방법 등 수치는 법령 원문과 공식 자료로 확인한 뒤 작성합니다.</li>
                 <li>계산 예시는 직접 계산해 검증하고, 단순화한 가정은 본문에 명시합니다.</li>
                 <li>글마다 근거 조문과 면책 고지를 함께 표시합니다.</li>
-                <li>현재 콘텐츠는 2027년 1월 1일 시행 예정인 가상자산 과세 기준으로 작성되어 있으며,
-                  세법이 개정되면 관련 글과 계산기를 갱신합니다.</li>
+                <li>현재 콘텐츠는 2029년 1월 1일 시행 예정인 가상자산 과세 기준(2026년 11월 30일 국회 재정경제기획위원회 의결 소득세법 개정안, 본회의 의결·공포 전)으로 작성되어 있으며,
+                  법이 확정되거나 바뀌면 관련 글과 계산기를 갱신합니다.</li>
               </ul>
             </div>
             <div>
@@ -104,7 +104,7 @@ export default function AboutPage() {
             <div className="border-l-4 border-blue-500 bg-blue-50 p-4 rounded">
               <h3 className="font-bold text-blue-900 mb-2">✓ 가상화폐 세금 계산기</h3>
               <p className="text-blue-800 text-sm">
-                2027년 양도소득세 시행에 대비한 의제취득가액 특례 계산 및 예상 세액 산출을 제공합니다.
+                2029년 양도소득세 시행에 대비한 의제취득가액 특례 계산 및 예상 세액 산출을 제공합니다.
               </p>
             </div>
 
@@ -160,7 +160,7 @@ export default function AboutPage() {
             <div className="border-l-4 border-blue-500 bg-blue-50 p-4 rounded">
               <h3 className="font-bold text-blue-900 mb-2">✓ 코인 보유가격 기록기</h3>
               <p className="text-blue-800 text-sm">
-                보유 코인의 날짜별 가격을 기록하고 스크린샷과 함께 엑셀(XLSX)로 저장합니다. 2026년 12월 31일 시가 기록 등 세금 신고 증빙 자료를 한 번에 준비할 수 있습니다.
+                보유 코인의 날짜별 가격을 기록하고 스크린샷과 함께 엑셀(XLSX)로 저장합니다. 2028년 12월 31일 시가 기록 등 세금 신고 증빙 자료를 한 번에 준비할 수 있습니다.
               </p>
             </div>
 

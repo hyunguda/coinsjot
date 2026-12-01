@@ -52,7 +52,7 @@ export default function ProfitLossSimulatorPage() {
           <section>
             <h3 className="text-xl font-bold mb-4">손익통산이 중요한 이유</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              2027년부터 시행되는 가상자산 양도소득세에서는 동일 과세 기간 내 여러 종목의 손익을
+              2029년부터 시행되는 가상자산 양도소득세에서는 동일 과세 기간 내 여러 종목의 손익을
               합산해 과세합니다. 예를 들어 비트코인에서 1,000만원 이익을 얻었고 이더리움에서
               300만원 손실이 났다면, 과세 기준 이익은 700만원이 됩니다.
             </p>
@@ -128,7 +128,7 @@ export default function ProfitLossSimulatorPage() {
               <div className="border-l-4 border-yellow-500 bg-yellow-50 p-4">
                 <p className="font-semibold text-yellow-900 mb-2">Q. 의제취득가액 특례와 함께 적용할 수 있나요?</p>
                 <p className="text-yellow-800">
-                  네. 각 종목에 의제취득가액 특례(MAX(실제 취득가액, 2026.12.31 시가))를 먼저 적용한 뒤,
+                  네. 각 종목에 의제취득가액 특례(MAX(실제 취득가액, 2028.12.31 시가))를 먼저 적용한 뒤,
                   최종 취득가액을 이 계산기에 입력하면 됩니다. 의제취득가액 계산은{" "}
                   <a href="/calculators/deemed-acquisition-price" className="underline text-yellow-700 hover:text-yellow-900">
                     가상화폐 세금 계산기

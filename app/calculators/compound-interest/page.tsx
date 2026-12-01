@@ -110,7 +110,7 @@ export default function CompoundInterestPage() {
               <div className="border-l-4 border-yellow-500 bg-yellow-50 p-4">
                 <p className="font-semibold text-yellow-900 mb-2">Q. 세금은 계산에 포함되나요?</p>
                 <p className="text-yellow-800">
-                  아니요. 이 계산기는 세전 복리 수익을 계산합니다. 2027년부터 시행되는 가상자산
+                  아니요. 이 계산기는 세전 복리 수익을 계산합니다. 2029년부터 시행되는 가상자산
                   양도소득세를 고려하려면{" "}
                   <a href="/calculators/deemed-acquisition-price" className="underline text-yellow-700 hover:text-yellow-900">
                     가상화폐 세금 계산기

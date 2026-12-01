@@ -126,14 +126,15 @@ export default function ArticleCryptoVsStockTax() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-bold mb-4">② 해외 주식은 3년 이월공제 가능, 코인은 불가</h2>
+          <h2 className="text-2xl font-bold mb-4">② 해외 주식도 코인도 3년 이월공제 (코인은 2029년 발생분부터)</h2>
           <p className="leading-relaxed mb-4">
             해외 주식에서 손실이 발생한 경우, 그 손실을 <strong>최대 3년간 이월해서 다음 해 수익과 상계</strong>할 수 있습니다.
             예를 들어 올해 해외 주식에서 500만원 손실이 났다면, 내년 수익 500만원과 상계해 세금을 줄일 수 있습니다.
           </p>
           <p className="leading-relaxed mb-4">
-            하지만 <strong>코인은 이월공제가 불가</strong>합니다. 올해 발생한 손실은 올해 안에 다른 코인 수익과 상계하지 않으면
-            그대로 사라집니다. 12월 말이 지나면 공제받을 기회가 없어집니다.
+            코인도 달라졌습니다. 현행법은 코인 손실의 이월공제를 허용하지 않지만, 2026년 11월 30일 국회 재경위가 의결한 소득세법 개정안은
+            과세 유예(2029년 1월 1일 시행)와 함께 <strong>가상자산 손실 3년 이월공제</strong>를 도입합니다(본회의 의결·공포 전, 2029년 발생분부터 적용).
+            2029년 이전에 이미 매도해 확정된 손실은 이월 대상이 아닙니다.
           </p>
           <div className="rounded-xl border border-blue-100 overflow-hidden">
             <div className="bg-blue-50 px-5 py-3 border-b border-blue-200">
@@ -143,12 +144,12 @@ export default function ArticleCryptoVsStockTax() {
               <div>
                 <p className="font-medium text-blue-700 mb-1">해외 주식 (이월 가능)</p>
                 <p>2026년: 손실 500만원 → 이월 보관</p>
-                <p>2027년: 수익 700만원 − 이월손실 500만원 = 과세표준 200만원 → 세금 0원 (공제 내)</p>
+                <p>2029년: 수익 700만원 − 이월손실 500만원 = 과세표준 200만원 → 세금 0원 (공제 내)</p>
               </div>
               <div className="border-t border-gray-100 pt-3">
-                <p className="font-medium text-red-700 mb-1">코인 (이월 불가)</p>
-                <p>2026년: 손실 500만원 → 연내 상계 코인 없으면 소멸</p>
-                <p>2027년: 수익 700만원 − 250만원 = 과세표준 450만원 → 세금 <strong>99만원</strong></p>
+                <p className="font-medium text-blue-700 mb-1">코인 (재경위 의결안: 3년 이월)</p>
+                <p>2029년: 손실 500만원 → 결손금으로 신고 후 이월</p>
+                <p>2030년: 수익 700만원 − 250만원 − 이월손실 500만원 = 0원 → 세금 <strong>0원</strong></p>
               </div>
             </div>
           </div>
@@ -161,7 +162,7 @@ export default function ArticleCryptoVsStockTax() {
             서민형 기준 연 400만원 비과세가 적용됩니다.
           </p>
           <p className="leading-relaxed">
-            <strong>코인은 ISA 편입 대상이 아닙니다.</strong> 2027년 시행 예정인 가상자산 세제에 ISA 혜택이 포함되지 않아,
+            <strong>코인은 ISA 편입 대상이 아닙니다.</strong> 2029년 시행 예정인 가상자산 세제에 ISA 혜택이 포함되지 않아,
             코인 투자자는 이 절세 수단을 이용할 수 없습니다. 코인 수익에 대한 절세는 기본공제(250만원)와 손익통산, 연도 분산 실현 외에 선택지가 거의 없습니다.
           </p>
         </section>
@@ -217,7 +218,7 @@ export default function ArticleCryptoVsStockTax() {
               <span className="text-blue-500 font-bold mt-0.5">①</span>
               <span>
                 <strong>연내 손익통산:</strong> 수익이 난 코인과 손실 코인을 같은 해에 함께 정리해
-                세금을 줄입니다. 연말 이후에는 상계 기회가 없습니다.
+                세금을 줄입니다. 남는 손실은 3년간 이월해 공제받을 수 있습니다(재경위 의결안).
               </span>
             </li>
             <li className="flex gap-3">
@@ -230,7 +231,7 @@ export default function ArticleCryptoVsStockTax() {
             <li className="flex gap-3">
               <span className="text-blue-500 font-bold mt-0.5">③</span>
               <span>
-                <strong>의제취득가액 특례:</strong> 2026년 12월 31일 시가를 취득가로 인정받아
+                <strong>의제취득가액 특례:</strong> 2028년 12월 31일 시가를 취득가로 인정받아
                 과세 대상 양도차익 자체를 줄일 수 있습니다.
               </span>
             </li>
@@ -240,7 +241,7 @@ export default function ArticleCryptoVsStockTax() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

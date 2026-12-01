@@ -57,6 +57,15 @@ export default function ArticleNtsCryptoTaxNotice() {
       {/* 본문 */}
       <article className="space-y-10 text-gray-800">
 
+        <section className="bg-yellow-50 border border-yellow-200 rounded-xl p-5 text-sm leading-relaxed">
+          <p className="font-bold text-yellow-900 mb-2">업데이트 (2026년 12월 1일 기준)</p>
+          <p className="text-yellow-900">
+            이 글은 10월 13일 국정감사 당시의 발언을 정리한 것입니다. 이후 정부가 11월 5일 가상자산 소득과세를 2029년 1월 1일로 2년 유예하는 방안을 발표했고,
+            11월 30일 국회 재경위가 이를 담은 소득세법 개정안을 의결했습니다(본회의 의결·공포 전). 아래 본문의 ‘시행일 2027년 1월 1일’과
+            ‘2028년 5월 신고’는 10월 당시 현행법 기준이며, 의결안이 확정되면 시행일은 2029년 1월 1일, 첫 신고는 2030년 5월로 미뤄집니다.
+          </p>
+        </section>
+
         <section>
           <h2 className="text-2xl font-bold mb-4">핵심 요약</h2>
           <div className="bg-blue-50 border border-blue-200 rounded-xl p-5 text-sm text-blue-900 leading-relaxed space-y-2">
@@ -147,8 +156,8 @@ export default function ArticleNtsCryptoTaxNotice() {
             유예하거나 폐지하는 소득세법 개정안들이 발의되어 있습니다.
           </p>
           <p className="leading-relaxed">
-            현행법상 시행일은 2027년 1월 1일이며, 국회가 법을 바꾸지 않는 한 예정대로 시행됩니다. 이 글은 시행 여부를
-            예측하지 않으며, 확정된 사항이 나오면 관련 글을 갱신하겠습니다.
+            (10월 당시) 현행법상 시행일은 2027년 1월 1일였습니다. 이후 유예안이 재경위를 통과했고, 본회의를 통과하면 시행일은
+            2029년 1월 1일로 바뀝니다. 확정되면 관련 글을 갱신하겠습니다.
           </p>
         </section>
 
@@ -176,12 +185,12 @@ export default function ArticleNtsCryptoTaxNotice() {
                   <td className="px-4 py-3">국회 조세소위에서 세법 개정안 논의</td>
                 </tr>
                 <tr className="bg-gray-50">
-                  <td className="px-4 py-3 font-medium">2027년 1월 1일</td>
-                  <td className="px-4 py-3">현행법상 과세 시행일</td>
+                  <td className="px-4 py-3 font-medium">2027년 1월 1일 (변경 예정)</td>
+                  <td className="px-4 py-3">10월 당시 현행법상 과세 시행일 → 재경위 의결안은 2029년 1월 1일로 유예</td>
                 </tr>
                 <tr>
-                  <td className="px-4 py-3 font-medium">2028년 5월</td>
-                  <td className="px-4 py-3">2027년 귀속분 첫 신고·납부</td>
+                  <td className="px-4 py-3 font-medium">2028년 5월 (변경 예정)</td>
+                  <td className="px-4 py-3">10월 당시 2027년 귀속분 첫 신고·납부 → 유예안 적용 시 2029년 귀속분, 2030년 5월</td>
                 </tr>
               </tbody>
             </table>
@@ -192,8 +201,7 @@ export default function ArticleNtsCryptoTaxNotice() {
           <h2 className="text-2xl font-bold mb-4">투자자가 지금 할 일</h2>
           <p className="leading-relaxed mb-4">
             고시가 어떻게 나오든 공통으로 필요한 것은 <strong>기록</strong>입니다. 스테이킹 보상이나 에어드롭을 받았다면
-            받은 날짜, 수량, 그 시점의 시세를 지금부터 남겨두면 어떤 기준이 정해져도 대응할 수 있습니다. 2026년 이전부터
-            보유한 코인은 연말 보유 현황과 매수 기록도 함께 정리해 두세요.
+            받은 날짜, 수량, 그 시점의 시세를 지금부터 남겨두면 어떤 기준이 정해져도 대응할 수 있습니다. 매수 기록과 보유 현황도 함께 정리해 두세요.
           </p>
         </section>
 

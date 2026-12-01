@@ -67,7 +67,7 @@ export default function ArticleCryptoSeparateTaxation() {
           </p>
           <p className="leading-relaxed">
             반면 <strong>분리과세</strong>는 특정 소득을 종합소득과 분리해 별도의 단일 세율로
-            과세하는 방식입니다. 2027년부터 시행되는 <strong>가상자산 양도소득세는
+            과세하는 방식입니다. 2029년부터 시행되는 <strong>가상자산 양도소득세는
             분리과세</strong>입니다. 다른 소득과 합산하지 않고, 코인 수익에만
             22%(지방세 포함)를 적용합니다.
           </p>
@@ -216,7 +216,7 @@ export default function ArticleCryptoSeparateTaxation() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

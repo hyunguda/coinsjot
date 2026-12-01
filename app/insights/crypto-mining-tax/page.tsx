@@ -279,7 +279,7 @@ export default function ArticleCryptoMiningTax() {
         <section>
           <h2 className="text-2xl font-bold mb-4">⑥ 실제 세금 계산 예시</h2>
           <p className="leading-relaxed mb-4">
-            2027년 한 해 동안 비트코인을 두 차례 채굴해 받은 경우입니다.
+            2029년 한 해 동안 비트코인을 두 차례 채굴해 받은 경우입니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200">
             <table className="w-full text-sm">
@@ -293,13 +293,13 @@ export default function ArticleCryptoMiningTax() {
               </thead>
               <tbody className="divide-y divide-gray-100">
                 <tr>
-                  <td className="px-4 py-3 text-gray-600">2027년 3월</td>
+                  <td className="px-4 py-3 text-gray-600">2029년 3월</td>
                   <td className="px-4 py-3 text-center">0.005 BTC</td>
                   <td className="px-4 py-3 text-center">1억원/BTC</td>
                   <td className="px-4 py-3 text-center">50만원</td>
                 </tr>
                 <tr className="bg-gray-50">
-                  <td className="px-4 py-3 text-gray-600">2027년 7월</td>
+                  <td className="px-4 py-3 text-gray-600">2029년 7월</td>
                   <td className="px-4 py-3 text-center">0.005 BTC</td>
                   <td className="px-4 py-3 text-center">1.2억원/BTC</td>
                   <td className="px-4 py-3 text-center">60만원</td>
@@ -315,7 +315,7 @@ export default function ArticleCryptoMiningTax() {
           </div>
           <div className="rounded-xl border border-green-100 overflow-hidden mt-4">
             <div className="bg-green-50 px-5 py-3 border-b border-green-200">
-              <p className="font-bold text-green-800">2027년 말 전량 매도 시</p>
+              <p className="font-bold text-green-800">2029년 말 전량 매도 시</p>
             </div>
             <div className="px-5 py-4 text-sm text-gray-700 space-y-1">
               <p>매도가: 0.01 BTC × 1.5억원 = 150만원</p>
@@ -367,7 +367,7 @@ export default function ArticleCryptoMiningTax() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           채굴 활동의 사업소득 여부는 개인 상황에 따라 달라지므로 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

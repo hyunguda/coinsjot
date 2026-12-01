@@ -61,7 +61,7 @@ export default function ArticleLossHarvestingTiming() {
         <section>
           <h2 className="text-2xl font-bold mb-4">손익통산이란?</h2>
           <p className="leading-relaxed mb-4">
-            2027년부터 시행되는 가상자산 양도소득세는 <strong>연간 단위로 이익과 손실을 합산</strong>해 과세합니다.
+            2029년부터 시행되는 가상자산 양도소득세는 <strong>연간 단위로 이익과 손실을 합산</strong>해 과세합니다.
             이를 손익통산이라고 합니다. 핵심은 이렇습니다.
           </p>
           <div className="bg-blue-50 border border-blue-200 rounded-xl p-5 mb-4">

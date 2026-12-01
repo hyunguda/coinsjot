@@ -82,7 +82,7 @@ export default function ArticleCryptoNoAcquisitionRecord() {
                   <td className="px-4 py-3 text-center text-green-700 font-medium">대부분 복구</td>
                 </tr>
                 <tr>
-                  <td className="px-4 py-3 text-gray-600">2026.12.31 이전 매수분</td>
+                  <td className="px-4 py-3 text-gray-600">2028.12.31 이전 매수분</td>
                   <td className="px-4 py-3 text-gray-600">의제취득가액 특례 적용</td>
                   <td className="px-4 py-3 text-center text-blue-700 font-medium">절세 가능</td>
                 </tr>
@@ -225,32 +225,32 @@ export default function ArticleCryptoNoAcquisitionRecord() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-bold mb-4">④ 2026.12.31 이전 매수분 — 의제취득가액 특례</h2>
+          <h2 className="text-2xl font-bold mb-4">④ 2028.12.31 이전 매수분 — 의제취득가액 특례</h2>
           <p className="leading-relaxed mb-4">
-            2027년 1월 1일 가상자산 양도소득세 시행에 앞서, 정부는 <strong>의제취득가액 특례</strong>를 마련했습니다.
-            2026년 12월 31일 이전에 보유한 코인에 대해
-            <strong> 실제 취득가와 2026.12.31 시가 중 높은 쪽</strong>을 취득가액으로 선택할 수 있습니다.
+            2029년 1월 1일 가상자산 양도소득세 시행에 앞서, 정부는 <strong>의제취득가액 특례</strong>를 마련했습니다.
+            2028년 12월 31일 이전에 보유한 코인에 대해
+            <strong> 실제 취득가와 2028.12.31 시가 중 높은 쪽</strong>을 취득가액으로 선택할 수 있습니다.
           </p>
           <div className="rounded-xl border border-blue-100 overflow-hidden">
             <div className="bg-blue-50 px-5 py-3 border-b border-blue-200">
               <p className="font-bold text-blue-800">의제취득가액 적용 공식</p>
             </div>
             <div className="px-5 py-4 text-sm text-gray-700 space-y-1">
-              <p>취득가액 = <strong>MAX(실제 취득가, 2026.12.31 시가)</strong></p>
+              <p>취득가액 = <strong>MAX(실제 취득가, 2028.12.31 시가)</strong></p>
               <p className="mt-2 text-gray-500">
-                실제 취득가를 모를 경우, 2026.12.31 시가가 자동으로 취득가액 하한선이 됩니다.
+                실제 취득가를 모를 경우, 2028.12.31 시가가 자동으로 취득가액 하한선이 됩니다.
               </p>
             </div>
           </div>
           <p className="leading-relaxed mt-4 mb-4">
             예를 들어 2022년에 비트코인을 샀는데 취득가 기록이 없다고 가정합니다.
-            2026.12.31 비트코인 시가가 1억 2천만원이라면, 기록 유무와 관계없이
+            2028.12.31 비트코인 시가가 1억 2천만원이라면, 기록 유무와 관계없이
             <strong> 취득가액 1억 2천만원</strong>으로 신고할 수 있습니다.
           </p>
           <div className="rounded-xl border border-amber-100 bg-amber-50 px-5 py-4 text-sm text-amber-800">
-            <strong>주의:</strong> 의제취득가액 특례는 2026.12.31 이전 취득분에만 적용됩니다.
-            2027년 이후 매수한 코인의 취득가 기록이 없을 경우에는 이 특례를 사용할 수 없으므로,
-            <strong> 2027년 이후 매수분은 반드시 그때그때 기록해야 합니다.</strong>
+            <strong>주의:</strong> 의제취득가액 특례는 2028.12.31 이전 취득분에만 적용됩니다.
+            2029년 이후 매수한 코인의 취득가 기록이 없을 경우에는 이 특례를 사용할 수 없으므로,
+            <strong> 2029년 이후 매수분은 반드시 그때그때 기록해야 합니다.</strong>
           </div>
         </section>
 
@@ -290,7 +290,7 @@ export default function ArticleCryptoNoAcquisitionRecord() {
               <span>
                 <strong>세금 신고 소프트웨어 연동:</strong> Koinly, CoinTracker 등 해외 세금 도구는
                 거래소 API나 온체인 데이터를 자동으로 수집해 취득가를 산출합니다.
-                2027년 국내 신고 시 보조 자료로 활용할 수 있습니다.
+                2029년 국내 신고 시 보조 자료로 활용할 수 있습니다.
               </span>
             </li>
           </ul>
@@ -304,11 +304,11 @@ export default function ArticleCryptoNoAcquisitionRecord() {
           <div className="space-y-4">
             <div className="rounded-xl border border-gray-200 overflow-hidden">
               <div className="bg-gray-50 px-5 py-3 border-b border-gray-200">
-                <p className="font-bold text-gray-800">선택 1 — 의제취득가액 특례 적용 (2026.12.31 이전 매수분)</p>
+                <p className="font-bold text-gray-800">선택 1 — 의제취득가액 특례 적용 (2028.12.31 이전 매수분)</p>
               </div>
               <div className="px-5 py-4 text-sm text-gray-700">
                 <p>
-                  실제 취득가를 모르더라도 2026년 12월 31일 기준 시가를 취득가액으로 인정받을 수 있습니다.
+                  실제 취득가를 모르더라도 2028년 12월 31일 기준 시가를 취득가액으로 인정받을 수 있습니다.
                   <Link href="/calculators/deemed-acquisition-price" className="text-blue-600 hover:underline ml-1">
                     의제취득가액 계산기
                   </Link>로 절세 효과를 미리 시뮬레이션해보세요.
@@ -351,14 +351,14 @@ export default function ArticleCryptoNoAcquisitionRecord() {
             <li className="flex gap-3">
               <span className="text-blue-500 font-bold mt-0.5">③</span>
               <span>
-                <strong>2026.12.31 이전 매수분은 의제취득가액 특례:</strong> 취득가 기록이 없어도
-                2026년 말 시가를 취득가로 쓸 수 있어 세금을 크게 줄일 수 있습니다.
+                <strong>2028.12.31 이전 매수분은 의제취득가액 특례:</strong> 취득가 기록이 없어도
+                2028년 말 시가를 취득가로 쓸 수 있어 세금을 크게 줄일 수 있습니다.
               </span>
             </li>
             <li className="flex gap-3">
               <span className="text-blue-500 font-bold mt-0.5">④</span>
               <span>
-                <strong>2027년 이후 매수분은 지금부터 기록:</strong> 새로 매수하는 코인의 날짜·가격·수량을
+                <strong>2029년 이후 매수분은 지금부터 기록:</strong> 새로 매수하는 코인의 날짜·가격·수량을
                 바로 기록해두는 습관이 미래의 세금 분쟁을 막습니다.
               </span>
             </li>
@@ -368,7 +368,7 @@ export default function ArticleCryptoNoAcquisitionRecord() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           취득가액 입증 방법은 개인 상황에 따라 달라지므로 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>
@@ -377,7 +377,7 @@ export default function ArticleCryptoNoAcquisitionRecord() {
       <div className="mt-12 p-6 bg-blue-50 border border-blue-200 rounded-xl">
         <p className="font-bold text-blue-900 mb-1">관련 계산기</p>
         <p className="text-sm text-blue-700 mb-4">
-          2026.12.31 기준 시가를 활용한 의제취득가액 절세 효과를 계산해보세요.
+          2028.12.31 기준 시가를 활용한 의제취득가액 절세 효과를 계산해보세요.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link

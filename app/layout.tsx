@@ -52,6 +52,12 @@ export default function RootLayout({
         `}</Script>
       </head>
       <body className="flex flex-col min-h-screen bg-white text-gray-900">
+        {/* 과세 유예 안내 */}
+        <div className="bg-yellow-50 border-b border-yellow-200 text-yellow-900 text-xs sm:text-sm text-center px-4 py-2 leading-relaxed">
+          2026년 11월 30일 국회 재경위가 가상자산 과세 시행일을 2029년 1월 1일로 2년 미루는 소득세법 개정안을 의결했습니다(본회의 의결·공포 전).
+          확정되면 내용을 다시 갱신합니다.
+        </div>
+
         {/* Header/Navigation */}
         <header className="border-b border-gray-200 sticky top-0 bg-white/95 backdrop-blur z-40">
           <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">

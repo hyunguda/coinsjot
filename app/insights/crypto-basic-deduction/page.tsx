@@ -61,7 +61,7 @@ export default function ArticleCryptoBasicDeduction() {
         <section>
           <h2 className="text-2xl font-bold mb-4">250만원 기본공제란</h2>
           <p className="leading-relaxed mb-4">
-            2027년부터 시행되는 가상자산 양도소득세는 <strong>연간 순수익 250만원까지
+            2029년부터 시행되는 가상자산 양도소득세는 <strong>연간 순수익 250만원까지
             세금을 면제</strong>합니다. 이를 기본공제라고 합니다. 주식 양도소득세의
             기본공제(5,000만원)와 별개로, 가상자산에는 250만원이 적용됩니다.
           </p>
@@ -149,7 +149,7 @@ export default function ArticleCryptoBasicDeduction() {
           <p className="leading-relaxed mb-4">
             연간 순수익이 250만원 이하라면 납부 세액이 0원이지만, 신고 의무는
             과세 관청이 구체적으로 정하는 기준에 따라 달라집니다.
-            2027년 세부 시행령이 확정되면 소액 면제 신고 여부도 명확해질 예정입니다.
+            2029년 세부 시행령이 확정되면 소액 면제 신고 여부도 명확해질 예정입니다.
           </p>
           <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4 text-sm text-gray-700 leading-relaxed">
             <strong>주의:</strong> 수익이 250만원 미만이라도 거래 내역은 반드시 보관하세요.
@@ -173,7 +173,7 @@ export default function ArticleCryptoBasicDeduction() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

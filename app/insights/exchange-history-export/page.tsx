@@ -60,7 +60,7 @@ export default function ArticleExchangeHistoryExport() {
         <section>
           <h2 className="text-2xl font-bold mb-4">왜 지금 바로 저장해야 하나요?</h2>
           <p className="leading-relaxed mb-4">
-            2027년부터 가상자산 양도소득세가 시행되면 <strong>모든 매수·매도 기록</strong>이
+            2029년부터 가상자산 양도소득세가 시행되면 <strong>모든 매수·매도 기록</strong>이
             세금 계산의 근거가 됩니다. 문제는 거래소가 내역을 영구 보관해주지 않는다는 점입니다.
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 mb-4">

@@ -60,7 +60,7 @@ export default function ArticleCryptoGiftTaxStrategy() {
         <section>
           <h2 className="text-2xl font-bold mb-4">핵심 원리 — 취득가액이 리셋된다</h2>
           <p className="leading-relaxed mb-4">
-            2027년부터 가상자산 양도소득세가 시행되면, 코인을 매도할 때 취득가와 매도가의 차익에
+            2029년부터 가상자산 양도소득세가 시행되면, 코인을 매도할 때 취득가와 매도가의 차익에
             22% 세율이 붙습니다. 10년 전에 100만원에 산 비트코인을 1억원에 팔면 양도차익이
             9,900만원에 달하고, 세금도 수백만원이 됩니다.
           </p>

@@ -5,13 +5,13 @@ import { formatDate } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "거래소는 국세청에 내 코인 거래를 어떻게 보고할까 — 거래명세서·거래집계표 제출 일정 정리 | 코인 인사이트",
   description:
-    "2027년 1월 1일 거래분부터 국내 가상자산사업자는 거래명세서와 거래집계표를 국세청에 제출합니다. 누가, 무엇을, 언제 제출하는지와 투자자가 알아둘 점을 소득세법 제164조의4 기준으로 정리했습니다.",
+    "2029년 1월 1일 거래분부터 국내 가상자산사업자는 거래명세서와 거래집계표를 국세청에 제출합니다. 누가, 무엇을, 언제 제출하는지와 투자자가 알아둘 점을 소득세법 제164조의4 기준으로 정리했습니다.",
   keywords:
     "가상자산 거래명세서, 가상자산 거래집계표, 거래소 국세청 보고, 코인 거래내역 국세청, 소득세법 제164조의4, 코인 세금 거래소 제출",
   openGraph: {
     title: "거래소는 국세청에 내 코인 거래를 어떻게 보고할까 — 거래명세서·거래집계표 제출 일정 정리",
     description:
-      "2027년 1월 1일 거래분부터 국내 가상자산사업자는 거래명세서와 거래집계표를 국세청에 제출합니다. 누가, 무엇을, 언제 제출하는지와 투자자가 알아둘 점을 소득세법 제164조의4 기준으로 정리했습니다.",
+      "2029년 1월 1일 거래분부터 국내 가상자산사업자는 거래명세서와 거래집계표를 국세청에 제출합니다. 누가, 무엇을, 언제 제출하는지와 투자자가 알아둘 점을 소득세법 제164조의4 기준으로 정리했습니다.",
     type: "article",
   },
   alternates: {
@@ -49,7 +49,7 @@ export default function ArticleCryptoExchangeTaxReporting() {
           {ARTICLE.title}
         </h1>
         <p className="text-gray-500 text-lg leading-relaxed">
-          &lsquo;내가 신고하지 않으면 국세청이 모르지 않을까?&rsquo; 2027년부터는 그렇지 않습니다.
+          &lsquo;내가 신고하지 않으면 국세청이 모르지 않을까?&rsquo; 2029년부터는 그렇지 않습니다.
           국내 거래소가 이용자의 거래 자료를 정기적으로 국세청에 제출하기 때문입니다. 누가, 무엇을,
           언제 제출하는지 법령 기준으로 정리했습니다.
         </p>
@@ -63,11 +63,29 @@ export default function ArticleCryptoExchangeTaxReporting() {
           <div className="bg-blue-50 border border-blue-200 rounded-xl p-5 text-sm text-blue-900 leading-relaxed space-y-2">
             <p><strong>누가:</strong> 특정금융정보법에 따라 신고가 수리된 국내 가상자산사업자(거래소 등)</p>
             <p><strong>무엇을:</strong> 가상자산 거래명세서(분기별)와 거래집계표(연간)</p>
-            <p><strong>언제부터:</strong> 2027년 1월 1일 이후 거래분</p>
+            <p><strong>언제부터:</strong> 2029년 1월 1일 이후 거래분 (소득세 부과용). 2027~2028년 거래분은 과세준비용으로 별도 제출 (아래 안내 참고)</p>
             <p><strong>언제까지:</strong> 분기 종료일의 다음다음 달 말일</p>
           </div>
           <p className="text-sm text-gray-500 mt-3">
             근거: 소득세법 제164조의4, 같은 법 시행령 제216조의4, 국세청 &lsquo;가상자산사업자 거래자료 제출&rsquo; 안내.
+          </p>
+        </section>
+
+        <section className="bg-yellow-50 border border-yellow-200 rounded-xl p-5 text-sm leading-relaxed">
+          <p className="font-bold text-yellow-900 mb-2">수정 안내: 과세는 미뤄져도 자료 제출은 2027년부터 (2026년 12월 1일 기준)</p>
+          <p className="text-yellow-900 mb-2">
+            2026년 11월 30일 국회 재경위가 의결한 소득세법 개정안은 가상자산 소득과세를 2029년 1월 1일로 미루는 대신,
+            가상자산사업자에게 <strong>과세준비용 자료 제출 협조의무</strong>를 새로 부여했습니다.
+          </p>
+          <ul className="text-yellow-900 space-y-1 list-disc pl-5">
+            <li>대상: 2027년 1월 1일부터 2028년 12월 31일까지의 거래분</li>
+            <li>개인정보는 비식별 처리, 과세 준비 외 목적 사용 금지, 2029년 6월 30일까지 파기</li>
+            <li>제출 시기: 반기 또는 연도 종료일의 다음다음 달 말일</li>
+            <li>이 의무에는 과태료 등 벌칙 규정이 적용되지 않음</li>
+            <li>소득세 부과에 필요한 자료 제출은 2029년 1월 1일 이후 거래분부터 적용</li>
+          </ul>
+          <p className="text-yellow-900 mt-2">
+            아직 국회 본회의 의결과 공포 전이므로 확정되면 다시 갱신합니다. 아래 표는 소득세 부과용 제출 일정(소득세법 제164조의4 기준)입니다.
           </p>
         </section>
 
@@ -126,9 +144,9 @@ export default function ArticleCryptoExchangeTaxReporting() {
             </table>
           </div>
           <p className="leading-relaxed">
-            과세 첫해인 2027년 기준으로 보면, 2027년 1분기 거래 자료가 2027년 5월 말까지 처음 제출되고,
-            2027년 연간 집계표는 2028년 2월 말까지 제출됩니다. 투자자 본인의 첫 신고·납부는 그 직후인
-            <strong> 2028년 5월</strong>입니다.
+            과세 첫해인 2029년 기준으로 보면, 2029년 1분기 거래 자료가 2029년 5월 말까지 처음 제출되고,
+            2029년 연간 집계표는 2030년 2월 말까지 제출됩니다. 투자자 본인의 첫 신고·납부는 그 직후인
+            <strong> 2030년 5월</strong>입니다.
           </p>
         </section>
 
@@ -222,7 +240,7 @@ export default function ArticleCryptoExchangeTaxReporting() {
           <h2 className="text-2xl font-bold mb-4">참고: 법인은 이미 제출 중</h2>
           <p className="leading-relaxed">
             법인의 가상자산 거래 자료는 법인세법 제120조의4에 따라 2023년 1월 1일 이후 거래분부터 이미
-            제출되고 있습니다. 개인 거래분은 과세 시행에 맞춰 2027년 1월 1일 이후 거래분부터 제출됩니다.
+            제출되고 있습니다. 개인 거래분은 과세 시행에 맞춰 2029년 1월 1일 이후 거래분부터 제출됩니다.
           </p>
         </section>
 
@@ -231,7 +249,7 @@ export default function ArticleCryptoExchangeTaxReporting() {
           <div className="space-y-2 text-sm">
             {[
               { href: "/insights/exchange-history-export", label: "업비트·빗썸 거래 내역 보관·추출 방법" },
-              { href: "/insights/crypto-tax-filing-2027", label: "2027년 코인 세금 신고 방법 완벽 정리" },
+              { href: "/insights/crypto-tax-filing-2027", label: "2029년 코인 세금 신고 방법 완벽 정리" },
               { href: "/insights/overseas-exchange-tax", label: "바이낸스·바이비트 해외 거래소 코인도 세금 신고해야 할까?" },
               { href: "/insights/crypto-tax-penalty", label: "코인 세금 신고 안 하면? 가산세·불이익 정리" },
             ].map((item) => (
@@ -250,7 +268,7 @@ export default function ArticleCryptoExchangeTaxReporting() {
           <h2 className="text-2xl font-bold mb-4">정리: 핵심 체크리스트</h2>
           <div className="space-y-2">
             {[
-              "2027년 1월 1일 거래분부터 국내 가상자산사업자가 거래 자료를 국세청에 제출",
+              "2029년 1월 1일 거래분부터 국내 가상자산사업자가 거래 자료를 국세청에 제출",
               "거래명세서는 분기별, 거래집계표는 연간 제출",
               "제출 기한은 분기 종료일의 다음다음 달 말일 (4분기·연간은 다음 해 2월 말)",
               "거래소 제출과 별개로 본인이 다음 해 5월에 직접 신고·납부",

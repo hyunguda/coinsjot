@@ -40,7 +40,7 @@ const TERMS = [
   },
   {
     term: "의제취득가액",
-    def: "2026년 12월 31일 이전부터 보유한 코인에 적용되는 특례입니다. 실제 취득가액과 2026년 12월 31일 시가 중 큰 금액을 취득가액으로 봅니다.",
+    def: "2028년 12월 31일 이전부터 보유한 코인에 적용되는 특례입니다. 실제 취득가액과 2028년 12월 31일 시가 중 큰 금액을 취득가액으로 봅니다.",
   },
   {
     term: "필요경비",
@@ -160,7 +160,7 @@ export default function ArticleCryptoTaxGlossary() {
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium">실제 취득가액 vs 의제취득가액</td>
-                  <td className="px-4 py-3">실제로 산 가격 vs 2026년 말 이전 보유분에 한해 연말 시가와 비교해 큰 금액을 인정</td>
+                  <td className="px-4 py-3">실제로 산 가격 vs 2028년 말 이전 보유분에 한해 기준일 시가와 비교해 큰 금액을 인정</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">과세기간 vs 신고 기한</td>
@@ -174,7 +174,7 @@ export default function ArticleCryptoTaxGlossary() {
         <section>
           <h2 className="text-2xl font-bold mb-4">예시로 한 번에 따라가 보기</h2>
           <p className="leading-relaxed mb-4">
-            2027년에 코인을 2,000만원에 사서 같은 해에 3,000만원에 팔았고, 매수·매도 수수료가
+            2029년에 코인을 2,000만원에 사서 같은 해에 3,000만원에 팔았고, 매수·매도 수수료가
             합계 10만원이었다고 가정해보겠습니다. 다른 코인 거래는 없었다고 가정합니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
@@ -230,7 +230,7 @@ export default function ArticleCryptoTaxGlossary() {
               { href: "/insights/transaction-fee-deduction", label: "거래 수수료를 필요경비에 넣는 방법" },
               { href: "/insights/crypto-basic-deduction", label: "250만원 기본공제 완벽 정리" },
               { href: "/insights/crypto-separate-taxation", label: "코인 소득이 분리과세인 이유" },
-              { href: "/insights/crypto-loss-carryforward", label: "손실 이월공제가 안 되는 이유와 연내 손익통산" },
+              { href: "/insights/crypto-loss-carryforward", label: "코인 손실 이월공제 3년과 연내 손익통산" },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -252,7 +252,7 @@ export default function ArticleCryptoTaxGlossary() {
               "여러 코인의 이익과 손실은 1년 단위로 합산(손익통산)",
               "기본공제 연 250만원을 뺀 금액이 과세표준",
               "세율은 지방소득세 포함 22%, 근로소득과 합산하지 않는 분리과세",
-              "2026년 말 이전 보유분은 의제취득가액 특례 확인",
+              "2028년 말 이전 보유분은 의제취득가액 특례 확인",
               "신고·납부는 다음 해 5월",
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-3 py-2 border-b border-gray-100 last:border-0">

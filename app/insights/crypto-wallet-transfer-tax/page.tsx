@@ -294,7 +294,7 @@ export default function ArticleCryptoWalletTransferTax() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           개인 상황에 따라 세금 처리 방법이 달라질 수 있으므로 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

@@ -5,13 +5,13 @@ import { formatDate } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "코인 수익이 많으면 건강보험료도 오른다 | 코인 인사이트",
   description:
-    "2027년 코인 양도소득세 시행 후 지역가입자는 코인 수익이 건강보험료 산정에 포함될 수 있습니다. 직장가입자·지역가입자별 차이와 예상 추가 보험료를 정리했습니다.",
+    "2029년 코인 양도소득세 시행 후 지역가입자는 코인 수익이 건강보험료 산정에 포함될 수 있습니다. 직장가입자·지역가입자별 차이와 예상 추가 보험료를 정리했습니다.",
   keywords:
     "코인 건강보험료, 가상자산 건강보험, 지역가입자 코인 수익, 코인 보험료, 가상자산 소득 건보료",
   openGraph: {
     title: "코인 수익이 많으면 건강보험료도 오른다",
     description:
-      "2027년 코인 양도소득세 시행 후 지역가입자는 코인 수익이 건강보험료 산정에 포함될 수 있습니다. 직장가입자·지역가입자별 차이와 예상 추가 보험료를 정리했습니다.",
+      "2029년 코인 양도소득세 시행 후 지역가입자는 코인 수익이 건강보험료 산정에 포함될 수 있습니다. 직장가입자·지역가입자별 차이와 예상 추가 보험료를 정리했습니다.",
     type: "article",
   },
   alternates: {
@@ -61,7 +61,7 @@ export default function ArticleCryptoHealthInsurance() {
           <h2 className="text-2xl font-bold mb-4">왜 건강보험료가 오르나</h2>
           <p className="leading-relaxed mb-4">
             건강보험료는 <strong>소득·재산·자동차</strong>를 기준으로 산정됩니다.
-            2027년부터 가상자산 양도소득세가 시행되면, 코인 매도 수익이 과세 소득으로 공식
+            2029년부터 가상자산 양도소득세가 시행되면, 코인 매도 수익이 과세 소득으로 공식
             잡힙니다. 건강보험 당국은 이 소득 자료를 국세청으로부터 받아 보험료 부과에
             활용합니다.
           </p>
@@ -95,7 +95,7 @@ export default function ArticleCryptoHealthInsurance() {
                   <p className="text-yellow-900 text-sm">
                     가상자산 양도소득이 이 "보수 외 소득" 범위에 포함될 경우,
                     코인 수익이 2,000만원을 넘는 직장인도 추가 보험료 대상이 됩니다.
-                    2027년 시행 세칙에서 구체적 포함 여부가 확정됩니다.
+                    2029년 시행 세칙에서 구체적 포함 여부가 확정됩니다.
                   </p>
                 </div>
               </div>
@@ -183,16 +183,16 @@ export default function ArticleCryptoHealthInsurance() {
           <div className="relative pl-6 border-l-2 border-blue-200 space-y-6">
             <div className="relative">
               <span className="absolute -left-[1.45rem] top-1 w-4 h-4 rounded-full bg-blue-500 border-2 border-white"></span>
-              <p className="font-semibold">2027년 중 코인 매도, 수익 발생</p>
+              <p className="font-semibold">2029년 중 코인 매도, 수익 발생</p>
             </div>
             <div className="relative">
               <span className="absolute -left-[1.45rem] top-1 w-4 h-4 rounded-full bg-blue-400 border-2 border-white"></span>
-              <p className="font-semibold">2028년 5월 양도소득세 신고·납부</p>
+              <p className="font-semibold">2030년 5월 양도소득세 신고·납부</p>
               <p className="text-sm text-gray-500 mt-1">국세청이 소득 자료를 건보공단에 통보</p>
             </div>
             <div className="relative">
               <span className="absolute -left-[1.45rem] top-1 w-4 h-4 rounded-full bg-orange-400 border-2 border-white"></span>
-              <p className="font-semibold">2028년 하반기 건강보험료 조정 통보</p>
+              <p className="font-semibold">2030년 하반기 건강보험료 조정 통보</p>
               <p className="text-sm text-gray-500 mt-1">코인 수익이 소득에 반영되어 보험료 재산정</p>
             </div>
           </div>
@@ -231,7 +231,7 @@ export default function ArticleCryptoHealthInsurance() {
               <li className="flex gap-2">
                 <span className="font-bold flex-shrink-0">✓</span>
                 <span>
-                  <strong>2027년 시행 세칙 확인</strong> — 가상자산 양도소득의 건보료 포함 여부와
+                  <strong>2029년 시행 세칙 확인</strong> — 가상자산 양도소득의 건보료 포함 여부와
                   계산 방식은 시행 규칙이 확정된 뒤 재확인해야 합니다.
                 </span>
               </li>
@@ -242,7 +242,7 @@ export default function ArticleCryptoHealthInsurance() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무·보험 조언이 아닙니다.
-          건강보험료 산정 기준과 가상자산 소득 포함 범위는 2027년 시행 세칙 확정 전까지
+          건강보험료 산정 기준과 가상자산 소득 포함 범위는 2029년 시행 세칙 확정 전까지
           변경될 수 있습니다. 정확한 내용은 국민건강보험공단 및 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

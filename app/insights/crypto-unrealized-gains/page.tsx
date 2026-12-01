@@ -92,7 +92,7 @@ export default function ArticleCryptoUnrealizedGains() {
               </div>
               <div className="px-5 py-4 text-sm text-gray-700 space-y-1">
                 <p>2026년 1월: 비트코인 5,000만원에 매수</p>
-                <p>2026년 12월: 비트코인 평가액 1억원 (미매도)</p>
+                <p>2028년 12월: 비트코인 평가액 1억원 (미매도)</p>
                 <p className="text-green-700 font-medium mt-2">
                   수익 5,000만원이지만 매도하지 않았으므로 납부세액: <strong>0원</strong>
                 </p>
@@ -188,7 +188,7 @@ export default function ArticleCryptoUnrealizedGains() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

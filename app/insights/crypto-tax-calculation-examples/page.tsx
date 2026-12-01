@@ -60,7 +60,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
         <section>
           <h2 className="text-2xl font-bold mb-4">계산 공식부터 확인</h2>
           <p className="leading-relaxed mb-4">
-            아래 예시는 모두 같은 공식으로 계산합니다. 모든 예시는 2027년 1월 1일 이후
+            아래 예시는 모두 같은 공식으로 계산합니다. 모든 예시는 2029년 1월 1일 이후
             양도한 경우이며, 지방소득세를 포함한 세율 22%를 적용했습니다.
           </p>
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 space-y-2 text-sm">
@@ -73,7 +73,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
         <section>
           <h2 className="text-2xl font-bold mb-4">예시 1. 1년 순이익이 200만원인 경우</h2>
           <p className="leading-relaxed mb-4">
-            2027년 한 해 동안 코인을 사고팔아 수수료까지 뺀 순이익이 200만원이었다고 가정합니다.
+            2029년 한 해 동안 코인을 사고팔아 수수료까지 뺀 순이익이 200만원이었다고 가정합니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
             <table className="w-full text-sm">
@@ -116,7 +116,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
         <section>
           <h2 className="text-2xl font-bold mb-4">예시 2. 코인 하나를 사고판 경우 (수수료 포함)</h2>
           <p className="leading-relaxed mb-4">
-            2027년에 코인을 1,000만원에 사서 같은 해 1,800만원에 팔았고, 매수·매도 수수료가 합계 4만원이었다고 가정합니다.
+            2029년에 코인을 1,000만원에 사서 같은 해 1,800만원에 팔았고, 매수·매도 수수료가 합계 4만원이었다고 가정합니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
             <table className="w-full text-sm">
@@ -202,11 +202,11 @@ export default function ArticleCryptoTaxCalculationExamples() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-bold mb-4">예시 4. 2026년 이전에 산 코인을 2027년에 판 경우</h2>
+          <h2 className="text-2xl font-bold mb-4">예시 4. 2028년 이전에 산 코인을 2029년에 판 경우</h2>
           <p className="leading-relaxed mb-4">
-            2024년에 3,000만원에 산 코인의 2026년 12월 31일 시가가 5,000만원이었고, 2027년에
-            6,000만원에 팔았다고 가정합니다(수수료는 생략). 2026년 12월 31일 이전부터 보유한
-            코인은 실제 취득가액과 2026년 12월 31일 시가 중 큰 금액을 취득가액으로 봅니다(의제취득가액).
+            2024년에 3,000만원에 산 코인의 2028년 12월 31일 시가가 5,000만원이었고, 2029년에
+            6,000만원에 팔았다고 가정합니다(수수료는 생략). 2028년 12월 31일 이전부터 보유한
+            코인은 실제 취득가액과 2028년 12월 31일 시가 중 큰 금액을 취득가액으로 봅니다(의제취득가액).
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
             <table className="w-full text-sm">
@@ -243,7 +243,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
           </div>
           <p className="leading-relaxed mb-4">
             실제 취득가액 3,000만원으로 계산했다면 과세표준 2,750만원, 세액 605만원이 됩니다.
-            반대로 2026년 12월 31일 시가가 2,000만원처럼 실제 취득가액보다 낮았다면,
+            반대로 2028년 12월 31일 시가가 2,000만원처럼 실제 취득가액보다 낮았다면,
             더 큰 금액인 실제 취득가액 3,000만원이 그대로 적용됩니다.
           </p>
           <p className="text-sm text-gray-500">
@@ -255,7 +255,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
         <section>
           <h2 className="text-2xl font-bold mb-4">예시 5. 같은 코인을 여러 번 나눠 산 경우</h2>
           <p className="leading-relaxed mb-4">
-            2027년 3월에 비트코인 1개를 8,000만원, 6월에 1개를 1억 2,000만원에 산 뒤 9월에 1개를 1억 3,000만원에 팔았다고 가정합니다(그해 추가 매수는 없고 수수료는 생략). 가상자산의 취득가액은 총평균법으로 계산합니다.
+            2029년 3월에 비트코인 1개를 8,000만원, 6월에 1개를 1억 2,000만원에 산 뒤 9월에 1개를 1억 3,000만원에 팔았다고 가정합니다(그해 추가 매수는 없고 수수료는 생략). 가상자산의 취득가액은 총평균법으로 계산합니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
             <table className="w-full text-sm">
@@ -323,7 +323,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
                   <td className="px-4 py-3 text-right">165만원</td>
                 </tr>
                 <tr className="bg-gray-50">
-                  <td className="px-4 py-3">4. 2026년 이전 보유분</td>
+                  <td className="px-4 py-3">4. 2028년 이전 보유분</td>
                   <td className="px-4 py-3 text-gray-500">의제취득가액 특례</td>
                   <td className="px-4 py-3 text-right">165만원</td>
                 </tr>
@@ -344,7 +344,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
               { href: "/insights/crypto-tax-glossary", label: "코인 세금 용어 총정리" },
               { href: "/insights/crypto-basic-deduction", label: "250만원 기본공제 완벽 정리" },
               { href: "/insights/transaction-fee-deduction", label: "거래 수수료를 필요경비에 넣는 방법" },
-              { href: "/insights/crypto-loss-carryforward", label: "손실 이월공제가 안 되는 이유와 연내 손익통산" },
+              { href: "/insights/crypto-loss-carryforward", label: "코인 손실 이월공제 3년과 연내 손익통산" },
               { href: "/insights/deemed-acquisition-price-special", label: "의제취득가액 특례 계산 방법" },
               { href: "/insights/coin-acquisition-cost-method", label: "취득가액 계산법: 총평균법이란?" },
             ].map((item) => (
@@ -366,7 +366,7 @@ export default function ArticleCryptoTaxCalculationExamples() {
               "1년 순이익이 250만원 이하면 납부할 세금 없음",
               "거래 수수료는 필요경비로 빼서 계산",
               "여러 코인의 이익과 손실은 같은 해 안에서 합산",
-              "2026년 말 이전 보유분은 실제 취득가액과 연말 시가 중 큰 금액 적용",
+              "2028년 말 이전 보유분은 실제 취득가액과 기준일(2028.12.31) 시가 중 큰 금액 적용",
               "나눠 산 코인은 총평균법으로 평균 단가 계산",
               "세율은 지방소득세 포함 22%",
             ].map((item, i) => (

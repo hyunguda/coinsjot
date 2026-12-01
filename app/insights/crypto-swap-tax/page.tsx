@@ -5,7 +5,7 @@ import { formatDate } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "코인을 다른 코인으로 바꾸면 세금이 발생할까? — 스왑 과세 기준 정리 | 코인 인사이트",
   description:
-    "비트코인을 이더리움으로 교환하는 것도 세금 신고 대상입니다. 2027년부터 코인↔코인 스왑은 양도로 간주해 과세됩니다. 과세 기준, 계산 방법, DEX 처리까지 정리했습니다.",
+    "비트코인을 이더리움으로 교환하는 것도 세금 신고 대상입니다. 2029년부터 코인↔코인 스왑은 양도로 간주해 과세됩니다. 과세 기준, 계산 방법, DEX 처리까지 정리했습니다.",
   keywords:
     "코인 스왑 세금, 코인 교환 과세, 비트코인 이더리움 교환 세금, 가상자산 스왑 양도세, DEX 세금",
   openGraph: {
@@ -67,7 +67,7 @@ export default function ArticleCryptoSwapTax() {
             &lsquo;대가&rsquo;로 받고 양도한 것이기 때문입니다.
           </p>
           <p className="leading-relaxed">
-            2027년부터 시행되는 가상자산 양도소득세는 이 원칙을 그대로 적용합니다.
+            2029년부터 시행되는 가상자산 양도소득세는 이 원칙을 그대로 적용합니다.
             원화(KRW) 출금이 없어도, 거래소 계정 안에서 이루어진 교환이어도,
             코인↔코인 스왑은 <strong>과세 이벤트</strong>입니다.
           </p>
@@ -194,7 +194,7 @@ export default function ArticleCryptoSwapTax() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          가상자산 양도소득세는 2027년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
+          가상자산 양도소득세는 2029년 시행 예정이며, 세부 규정은 시행 전까지 변경될 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>

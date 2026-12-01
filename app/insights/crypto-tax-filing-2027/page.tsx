@@ -3,15 +3,15 @@ import Link from "next/link";
 import { formatDate } from "@/lib/insights";
 
 export const metadata: Metadata = {
-  title: "2027년 코인 세금 신고 방법 완벽 정리 | 코인 인사이트",
+  title: "2029년 코인 세금 신고 방법 완벽 정리 | 코인 인사이트",
   description:
-    "2027년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요? 신고 방법, 기한, 필요 서류, 종합소득세와의 차이까지 정리했습니다.",
+    "2029년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요? 신고 방법, 기한, 필요 서류, 종합소득세와의 차이까지 정리했습니다.",
   keywords:
-    "코인 세금 신고 방법, 가상자산 양도소득세 신고, 홈택스 코인 신고, 2027 가상화폐 세금, 종합소득세 신고",
+    "코인 세금 신고 방법, 가상자산 양도소득세 신고, 홈택스 코인 신고, 2029 가상화폐 세금, 종합소득세 신고",
   openGraph: {
-    title: "2027년 코인 세금 신고 방법 완벽 정리",
+    title: "2029년 코인 세금 신고 방법 완벽 정리",
     description:
-      "2027년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요? 신고 방법, 기한, 필요 서류, 종합소득세와의 차이까지 정리했습니다.",
+      "2029년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요? 신고 방법, 기한, 필요 서류, 종합소득세와의 차이까지 정리했습니다.",
     type: "article",
   },
   alternates: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 const ARTICLE = {
-  title: "2027년 코인 세금 신고 방법 완벽 정리",
+  title: "2029년 코인 세금 신고 방법 완벽 정리",
   date: "2026-09-13",
   category: "신고 준비",
 };
@@ -49,7 +49,7 @@ export default function ArticleCryptoTaxFiling2027() {
           {ARTICLE.title}
         </h1>
         <p className="text-gray-500 text-lg leading-relaxed">
-          2027년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요?
+          2029년부터 시작되는 가상자산 양도소득세, 어떻게 신고해야 할까요?
           신고 방법·기한·필요 서류·종합소득세와의 차이까지 정리했습니다.
         </p>
       </header>
@@ -60,7 +60,7 @@ export default function ArticleCryptoTaxFiling2027() {
         <section>
           <h2 className="text-2xl font-bold mb-4">신고 대상자는 누구인가요?</h2>
           <p className="leading-relaxed mb-4">
-            2027년 1월 1일 이후 가상자산을 <strong>매도해 양도차익이 발생한 사람</strong>이라면
+            2029년 1월 1일 이후 가상자산을 <strong>매도해 양도차익이 발생한 사람</strong>이라면
             모두 신고 대상입니다. 연간 양도차익이 기본공제 250만원 이하라면 납부세액은 0원이지만,
             신고 의무가 면제되는지는 세부 규정을 확인해야 합니다.
           </p>
@@ -93,7 +93,7 @@ export default function ArticleCryptoTaxFiling2027() {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">최초 신고 기간</td>
-                  <td className="px-4 py-3">2028년 5월 1일 ~ 5월 31일 (2027년 귀속분)</td>
+                  <td className="px-4 py-3">2030년 5월 1일 ~ 5월 31일 (2029년 귀속분)</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium">신고 방법</td>
@@ -127,7 +127,7 @@ export default function ArticleCryptoTaxFiling2027() {
               },
               {
                 title: "취득가액 증빙 서류",
-                desc: "의제취득가액 특례 적용 시 2026년 12월 31일 시가 증빙 (거래소 스크린샷, 공시자료 등).",
+                desc: "의제취득가액 특례 적용 시 2028년 12월 31일 시가 증빙 (거래소 스크린샷, 공시자료 등).",
                 required: true,
               },
               {
@@ -161,13 +161,13 @@ export default function ArticleCryptoTaxFiling2027() {
         <section>
           <h2 className="text-2xl font-bold mb-4">홈택스 신고 절차 (예상)</h2>
           <p className="leading-relaxed mb-4">
-            국세청은 2027년 신고 시즌에 맞춰 홈택스에 가상자산 신고 메뉴를 별도 제공할 예정입니다.
+            국세청은 2029년 신고 시즌에 맞춰 홈택스에 가상자산 신고 메뉴를 별도 제공할 예정입니다.
             현재 확정된 세부 UI는 공개되지 않았지만, 일반적인 절차는 다음과 같을 것으로 예상됩니다.
           </p>
           <div className="space-y-3">
             {[
               { step: "01", title: "홈택스 로그인", desc: "hometax.go.kr → 공동인증서 또는 간편인증 로그인" },
-              { step: "02", title: "가상자산 양도소득세 신고 메뉴 선택", desc: "신고/납부 → 세금신고 → 가상자산 양도소득세 (2028년 5월 오픈 예정)" },
+              { step: "02", title: "가상자산 양도소득세 신고 메뉴 선택", desc: "신고/납부 → 세금신고 → 가상자산 양도소득세 (2030년 5월 오픈 예정)" },
               { step: "03", title: "거래소 연동 또는 직접 입력", desc: "주요 거래소는 홈택스 연동이 지원될 예정입니다. 지원 안 되는 경우 직접 입력" },
               { step: "04", title: "취득가액·수수료 입력", desc: "의제취득가액 특례 선택 및 비용 입력" },
               { step: "05", title: "계산 결과 확인 후 신고 제출", desc: "납부세액 확인 → 제출 → 납부 (카드·계좌이체 등)" },
@@ -184,7 +184,7 @@ export default function ArticleCryptoTaxFiling2027() {
             ))}
           </div>
           <p className="mt-4 text-sm text-gray-500">
-            * 홈택스 가상자산 신고 메뉴의 실제 구성은 2027년 말~2028년 초 국세청 발표를 통해 확정됩니다.
+            * 홈택스 가상자산 신고 메뉴의 실제 구성은 2029년 말~2030년 초 국세청 발표를 통해 확정됩니다.
           </p>
         </section>
 
@@ -227,7 +227,7 @@ export default function ArticleCryptoTaxFiling2027() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다. 가상자산 양도소득세
-          세부 신고 방법은 2027년 국세청 고시에 따라 일부 달라질 수 있습니다. 실제 신고 전에 반드시
+          세부 신고 방법은 2029년 국세청 고시에 따라 일부 달라질 수 있습니다. 실제 신고 전에 반드시
           세무 전문가와 상담하시기 바랍니다.
         </div>
       </article>

@@ -116,7 +116,7 @@ export function DeemedAcquisitionCalculator() {
 
           <div>
             <label className="block text-sm font-semibold mb-2 text-gray-700">
-              2026년 12월 31일 기준 시가 (원)
+              2028년 12월 31일 기준 시가 (원)
               <span className="text-red-500 ml-1">*</span>
             </label>
             <input
@@ -127,7 +127,7 @@ export function DeemedAcquisitionCalculator() {
               placeholder="예: 80,000,000"
               className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
             />
-            <p className="text-xs text-gray-500 mt-1">2026년 12월 31일 거래소 시세 스크린샷 등으로 확인</p>
+            <p className="text-xs text-gray-500 mt-1">2028년 12월 31일 거래소 시세 스크린샷 등으로 확인</p>
           </div>
 
           <div>
@@ -173,7 +173,7 @@ export function DeemedAcquisitionCalculator() {
                 <p className="text-sm text-gray-600 mt-2">
                   {result.basis === "actual"
                     ? "✓ 실제 취득가액이 더 유리합니다"
-                    : "✓ 2026.12.31 시가가 더 유리합니다"}
+                    : "✓ 2028.12.31 시가가 더 유리합니다"}
                 </p>
               </div>
 
@@ -219,7 +219,7 @@ export function DeemedAcquisitionCalculator() {
                   <tr className="border-b-2 border-gray-300">
                     <th className="text-left py-3 px-4 font-semibold">항목</th>
                     <th className="text-right py-3 px-4 font-semibold">실제 취득가액 기준</th>
-                    <th className="text-right py-3 px-4 font-semibold">2026.12.31 시가 기준</th>
+                    <th className="text-right py-3 px-4 font-semibold">2028.12.31 시가 기준</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -262,7 +262,7 @@ export function DeemedAcquisitionCalculator() {
             <strong>1. 실제 취득가액:</strong> 코인을 구매한 당시의 구입 가격을 원(KRW) 단위로 입력합니다.
           </li>
           <li>
-            <strong>2. 2026년 12월 31일 시가:</strong> 거래소에서 확인할 수 있는 해당 날짜의 코인 가격을
+            <strong>2. 2028년 12월 31일 시가:</strong> 거래소에서 확인할 수 있는 해당 날짜의 코인 가격을
             입력합니다. 여러 거래소 가격 중 가장 높은 가격을 적용하는 것이 유리할 수 있습니다.
           </li>
           <li>

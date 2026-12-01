@@ -5,13 +5,13 @@ import { formatDate } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "쿠코인·MEXC 등 미신고 거래소 27곳 접속 차단 — 내 코인과 거래 기록은 어떻게 할까 | 코인 인사이트",
   description:
-    "2026년 10월 13일 금융정보분석원은 미신고 가상자산사업자 웹사이트 27곳의 국내 접속 차단을 발표했습니다. 무엇이 바뀌었는지, 이용자가 지금 확인할 것과 2027년 세금 신고를 위해 챙겨둘 기록을 정리했습니다.",
+    "2026년 10월 13일 금융정보분석원은 미신고 가상자산사업자 웹사이트 27곳의 국내 접속 차단을 발표했습니다. 무엇이 바뀌었는지, 이용자가 지금 확인할 것과 2029년 세금 신고를 위해 챙겨둘 기록을 정리했습니다.",
   keywords:
     "미신고 거래소 접속 차단, 해외 거래소 차단, 쿠코인 차단, MEXC 차단, 미신고 가상자산사업자, FIU 신고 거래소, 해외 거래소 세금",
   openGraph: {
     title: "쿠코인·MEXC 등 미신고 거래소 27곳 접속 차단 — 내 코인과 거래 기록은 어떻게 할까",
     description:
-      "2026년 10월 13일 금융정보분석원은 미신고 가상자산사업자 웹사이트 27곳의 국내 접속 차단을 발표했습니다. 무엇이 바뀌었는지, 이용자가 지금 확인할 것과 2027년 세금 신고를 위해 챙겨둘 기록을 정리했습니다.",
+      "2026년 10월 13일 금융정보분석원은 미신고 가상자산사업자 웹사이트 27곳의 국내 접속 차단을 발표했습니다. 무엇이 바뀌었는지, 이용자가 지금 확인할 것과 2029년 세금 신고를 위해 챙겨둘 기록을 정리했습니다.",
     type: "article",
   },
   alternates: {
@@ -50,7 +50,7 @@ export default function ArticleUnregisteredExchangeBlock() {
         </h1>
         <p className="text-gray-500 text-lg leading-relaxed">
           앱 설치 차단에 이어 이번에는 웹사이트까지 막혔습니다. 해외 거래소에 코인이나 거래 기록이 남아 있다면
-          지금 확인할 것과, 2027년 세금 신고를 위해 챙겨둘 것을 정리했습니다. (2026년 10월 13일 발표 기준)
+          지금 확인할 것과, 2029년 세금 신고를 위해 챙겨둘 것을 정리했습니다. (2026년 10월 13일 발표 기준)
         </p>
       </header>
 
@@ -164,7 +164,7 @@ export default function ArticleUnregisteredExchangeBlock() {
         <section>
           <h2 className="text-2xl font-bold mb-4">세금 관점에서 챙겨둘 기록</h2>
           <p className="leading-relaxed mb-4">
-            거래소가 막혀도 2027년 1월 1일 이후 그 거래소에서 생긴 소득을 신고할 의무는 그대로입니다. 특히 차단된
+            거래소가 막혀도 2029년 1월 1일 이후 그 거래소에서 생긴 소득을 신고할 의무는 그대로입니다. 특히 차단된
             거래소는 나중에 거래 기록을 다시 받기 어려울 수 있어, 지금 남겨두는 기록이 곧 세금 증빙이 됩니다.
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200 mb-4">
@@ -178,15 +178,15 @@ export default function ArticleUnregisteredExchangeBlock() {
               <tbody className="divide-y divide-gray-100">
                 <tr>
                   <td className="px-4 py-3 font-medium">전체 거래 내역(매수·매도·수수료)</td>
-                  <td className="px-4 py-3">2027년 이후 매도 시 취득가액과 필요경비를 증명하는 자료</td>
+                  <td className="px-4 py-3">2029년 이후 매도 시 취득가액과 필요경비를 증명하는 자료</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">입출금 내역(코인 주소·수량·일시)</td>
                   <td className="px-4 py-3">다른 거래소·지갑으로 옮긴 코인의 취득가액을 이어서 증명</td>
                 </tr>
                 <tr>
-                  <td className="px-4 py-3 font-medium">2026년 말 보유 현황</td>
-                  <td className="px-4 py-3">2027년 1월 1일 전 보유분의 의제취득가액 특례 적용 시 참고</td>
+                  <td className="px-4 py-3 font-medium">2028년 말 보유 현황</td>
+                  <td className="px-4 py-3">2029년 1월 1일 전 보유분의 의제취득가액 특례 적용 시 참고</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">계정 정보 화면</td>
@@ -209,7 +209,7 @@ export default function ArticleUnregisteredExchangeBlock() {
               { href: "/insights/exchange-history-export", label: "업비트·빗썸 거래 내역 보관·추출 방법" },
               { href: "/insights/crypto-exchange-tax-reporting", label: "거래소는 국세청에 내 코인 거래를 어떻게 보고할까" },
               { href: "/insights/crypto-wallet-transfer-tax", label: "내 지갑 간 코인 이전, 세금이 발생할까?" },
-              { href: "/insights/crypto-year-end-market-price", label: "2026년 12월 31일 '시가'는 어떻게 정해질까" },
+              { href: "/insights/crypto-year-end-market-price", label: "2028년 12월 31일 '시가'는 어떻게 정해질까" },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -231,7 +231,7 @@ export default function ArticleUnregisteredExchangeBlock() {
               "내가 쓰는 거래소가 신고 사업자인지 FIU 홈페이지에서 확인",
               "남은 자산 인출은 DAXA·국내 거래소 공지를 확인하고 진행",
               "차단 전에 거래 내역·입출금 내역·연말 보유 현황을 저장 (세금 증빙)",
-              "거래소가 막혀도 2027년 이후 소득 신고 의무는 그대로",
+              "거래소가 막혀도 2029년 이후 소득 신고 의무는 그대로",
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-3 py-2 border-b border-gray-100 last:border-0">
                 <span className="text-blue-500 mt-0.5 flex-shrink-0">✓</span>
