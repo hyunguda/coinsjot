@@ -58,11 +58,11 @@ export default function ArticleNtsCryptoTaxNotice() {
       <article className="space-y-10 text-gray-800">
 
         <section className="bg-yellow-50 border border-yellow-200 rounded-xl p-5 text-sm leading-relaxed">
-          <p className="font-bold text-yellow-900 mb-2">업데이트 (2026년 12월 1일 기준)</p>
+          <p className="font-bold text-yellow-900 mb-2">업데이트 (2026년 12월 3일 기준)</p>
           <p className="text-yellow-900">
             이 글은 10월 13일 국정감사 당시의 발언을 정리한 것입니다. 이후 정부가 11월 5일 가상자산 소득과세를 2029년 1월 1일로 2년 유예하는 방안을 발표했고,
-            11월 30일 국회 재경위가 이를 담은 소득세법 개정안을 의결했습니다(본회의 의결·공포 전). 아래 본문의 ‘시행일 2027년 1월 1일’과
-            ‘2028년 5월 신고’는 10월 당시 현행법 기준이며, 의결안이 확정되면 시행일은 2029년 1월 1일, 첫 신고는 2030년 5월로 미뤄집니다.
+            12월 2일 국회 본회의가 이를 담은 소득세법 개정안을 통과시켰습니다. 아래 본문의 ‘시행일 2027년 1월 1일’과
+            ‘2028년 5월 신고’는 10월 당시 현행법 기준이며, 개정법에 따라 시행일은 2029년 1월 1일, 첫 신고는 2030년 5월로 미뤄졌습니다.
           </p>
         </section>
 
@@ -156,8 +156,8 @@ export default function ArticleNtsCryptoTaxNotice() {
             유예하거나 폐지하는 소득세법 개정안들이 발의되어 있습니다.
           </p>
           <p className="leading-relaxed">
-            (10월 당시) 현행법상 시행일은 2027년 1월 1일였습니다. 이후 유예안이 재경위를 통과했고, 본회의를 통과하면 시행일은
-            2029년 1월 1일로 바뀝니다. 확정되면 관련 글을 갱신하겠습니다.
+            (10월 당시) 현행법상 시행일은 2027년 1월 1일였습니다. 이후 유예안이 12월 2일 본회의를 통과해 시행일은
+            2029년 1월 1일로 바뀌었습니다.
           </p>
         </section>
 
@@ -186,11 +186,11 @@ export default function ArticleNtsCryptoTaxNotice() {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-4 py-3 font-medium">2027년 1월 1일 (변경 예정)</td>
-                  <td className="px-4 py-3">10월 당시 현행법상 과세 시행일 → 재경위 의결안은 2029년 1월 1일로 유예</td>
+                  <td className="px-4 py-3">10월 당시 현행법상 과세 시행일 → 개정법은 2029년 1월 1일로 유예</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium">2028년 5월 (변경 예정)</td>
-                  <td className="px-4 py-3">10월 당시 2027년 귀속분 첫 신고·납부 → 유예안 적용 시 2029년 귀속분, 2030년 5월</td>
+                  <td className="px-4 py-3">10월 당시 2027년 귀속분 첫 신고·납부 → 개정법에 따라 2029년 귀속분, 2030년 5월</td>
                 </tr>
               </tbody>
             </table>

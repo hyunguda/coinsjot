@@ -72,9 +72,9 @@ export default function ArticleCryptoExchangeTaxReporting() {
         </section>
 
         <section className="bg-yellow-50 border border-yellow-200 rounded-xl p-5 text-sm leading-relaxed">
-          <p className="font-bold text-yellow-900 mb-2">수정 안내: 과세는 미뤄져도 자료 제출은 2027년부터 (2026년 12월 1일 기준)</p>
+          <p className="font-bold text-yellow-900 mb-2">수정 안내: 과세는 미뤄져도 자료 제출은 2027년부터 (2026년 12월 3일 기준)</p>
           <p className="text-yellow-900 mb-2">
-            2026년 11월 30일 국회 재경위가 의결한 소득세법 개정안은 가상자산 소득과세를 2029년 1월 1일로 미루는 대신,
+            2026년 12월 2일 국회 본회의를 통과한 소득세법 개정안은 가상자산 소득과세를 2029년 1월 1일로 미루는 대신,
             가상자산사업자에게 <strong>과세준비용 자료 제출 협조의무</strong>를 새로 부여했습니다.
           </p>
           <ul className="text-yellow-900 space-y-1 list-disc pl-5">
@@ -85,7 +85,7 @@ export default function ArticleCryptoExchangeTaxReporting() {
             <li>소득세 부과에 필요한 자료 제출은 2029년 1월 1일 이후 거래분부터 적용</li>
           </ul>
           <p className="text-yellow-900 mt-2">
-            아직 국회 본회의 의결과 공포 전이므로 확정되면 다시 갱신합니다. 아래 표는 소득세 부과용 제출 일정(소득세법 제164조의4 기준)입니다.
+            시행령 등 세부 기준이 나오면 다시 갱신합니다. 아래 표는 소득세 부과용 제출 일정(소득세법 제164조의4 기준)입니다.
           </p>
         </section>
 

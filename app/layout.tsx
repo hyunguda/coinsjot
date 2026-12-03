@@ -54,8 +54,8 @@ export default function RootLayout({
       <body className="flex flex-col min-h-screen bg-white text-gray-900">
         {/* 과세 유예 안내 */}
         <div className="bg-yellow-50 border-b border-yellow-200 text-yellow-900 text-xs sm:text-sm text-center px-4 py-2 leading-relaxed">
-          2026년 11월 30일 국회 재경위가 가상자산 과세 시행일을 2029년 1월 1일로 2년 미루는 소득세법 개정안을 의결했습니다(본회의 의결·공포 전).
-          확정되면 내용을 다시 갱신합니다.
+          2026년 12월 2일 국회 본회의에서 가상자산 과세 시행일을 2029년 1월 1일로 2년 미루고 손실 이월공제 3년을 도입하는 소득세법 개정안이 통과됐습니다.
+          시행령 등 세부 기준이 나오면 내용을 갱신합니다.
         </div>
 
         {/* Header/Navigation */}

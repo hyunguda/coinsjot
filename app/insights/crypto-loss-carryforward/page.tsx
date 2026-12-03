@@ -5,7 +5,7 @@ import { formatDate } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "코인 손실, 3년간 이월해 공제받는다 — 2029년 과세와 함께 도입되는 손실 이월공제 | 코인 인사이트",
   description:
-    "2026년 11월 30일 국회 재경위가 의결한 소득세법 개정안에는 가상자산 손실을 최대 3년간 이월해 공제하는 제도가 담겼습니다. 적용 시점, 신고 방법, 연내 손익통산과의 차이를 정리했습니다.",
+    "2026년 12월 2일 국회 본회의를 통과한 소득세법 개정안에는 가상자산 손실을 최대 3년간 이월해 공제하는 제도가 담겼습니다. 적용 시점, 신고 방법, 연내 손익통산과의 차이를 정리했습니다.",
   keywords:
     "코인 이월공제, 가상자산 손실 이월, 코인 손익통산, 가상자산 결손금, 코인 손실 처리",
   openGraph: {
@@ -51,8 +51,8 @@ export default function ArticleCryptoLossCarryforward() {
         <p className="text-gray-500 text-lg leading-relaxed">
           이 글은 2026년 9월 처음 작성될 때 가상자산에는 이월공제가 없다고 정리했습니다.
           2026년 11월 정부가 과세를 2029년으로 미루면서 손실 이월공제 3년을 함께 도입하기로 했고,
-          11월 30일 국회 재경위가 이를 담은 소득세법 개정안을 의결했습니다. 본회의 통과 전의 내용이므로
-          확정되면 다시 갱신합니다.
+          12월 2일 국회 본회의가 이를 담은 소득세법 개정안을 통과시켰습니다. 시행령 등 세부 기준이
+          나오면 다시 갱신합니다.
         </p>
       </header>
 
@@ -60,11 +60,11 @@ export default function ArticleCryptoLossCarryforward() {
       <article className="space-y-10 text-gray-800">
 
         <section className="bg-yellow-50 border border-yellow-200 rounded-xl p-5 text-sm leading-relaxed">
-          <p className="font-bold text-yellow-900 mb-2">수정 안내 (2026년 12월 1일 기준)</p>
+          <p className="font-bold text-yellow-900 mb-2">수정 안내 (2026년 12월 3일 기준)</p>
           <p className="text-yellow-900">
-            기존 글은 이월공제가 없다는 전제였으나, 재경위 의결안에는 가상자산 결손금을 3년간 이월해
-            공제하는 내용이 포함되었습니다. 본회의 의결과 공포 전까지는 확정이 아니므로, 계획을 세우실 때는
-            최종 확정 여부를 확인하세요.
+            기존 글은 이월공제가 없다는 전제였으나, 12월 2일 본회의를 통과한 개정안에는 가상자산 결손금을 3년간 이월해
+            공제하는 내용이 포함되었습니다. 신고 방법 등 세부 사항은 시행령과 국세청 안내로 정해지므로
+            나오는 대로 반영하겠습니다.
           </p>
         </section>
 
@@ -77,7 +77,7 @@ export default function ArticleCryptoLossCarryforward() {
             세금을 매기는 방식입니다.
           </p>
           <p className="leading-relaxed">
-            재경위 의결안에 따르면 가상자산 소득에서 <strong>필요경비가 총수입금액을 넘는 금액을
+            개정법에 따르면 가상자산 소득에서 <strong>필요경비가 총수입금액을 넘는 금액을
             결손금</strong>으로 보고, 발생한 과세기간 종료일부터 <strong>3년 이내에 끝나는
             과세기간</strong>의 소득금액을 계산할 때 먼저 발생한 결손금부터 공제합니다.
             결손금은 신고해야 하며, 과세표준 없이 결손금만 있는 경우에도 신고할 수 있습니다.
@@ -87,7 +87,7 @@ export default function ArticleCryptoLossCarryforward() {
         <section>
           <h2 className="text-2xl font-bold mb-4">구체적으로 어떤 의미인가</h2>
           <p className="leading-relaxed mb-6">
-            의결안의 이월공제는 <strong>2029년 1월 1일이 속하는 과세기간의 결손금 발생분부터</strong> 적용됩니다.
+            개정법의 이월공제는 <strong>2029년 1월 1일이 속하는 과세기간의 결손금 발생분부터</strong> 적용됩니다.
             2028년까지는 과세 자체가 없으므로 그 기간의 손실은 공제받을 수 없습니다. 아래 두 상황을 비교하면
             차이가 분명해집니다. (예시이며 수수료 등은 생략했습니다.)
           </p>
@@ -95,7 +95,7 @@ export default function ArticleCryptoLossCarryforward() {
           <div className="space-y-4">
             <div className="rounded-xl border border-blue-200 overflow-hidden">
               <div className="bg-blue-50 px-5 py-3 border-b border-blue-200">
-                <p className="font-bold text-blue-800">상황 A — 의결안대로 이월공제가 적용될 때</p>
+                <p className="font-bold text-blue-800">상황 A — 개정법대로 이월공제가 적용될 때</p>
               </div>
               <div className="px-5 py-4 text-sm text-gray-700 space-y-2">
                 <p>2029년: 비트코인 −2,000만원 손실 (결손금으로 신고)</p>
@@ -128,7 +128,7 @@ export default function ArticleCryptoLossCarryforward() {
         <section>
           <h2 className="text-2xl font-bold mb-4">기본공제 250만원은 달라지지 않았다</h2>
           <p className="leading-relaxed mb-4">
-            재경위 의결안은 기본공제를 현행 <strong>연 250만원</strong>으로 유지했습니다. 상향안은 반영되지 않았습니다.
+            개정법은 기본공제를 현행 <strong>연 250만원</strong>으로 유지했습니다. 상향안은 반영되지 않았습니다.
             이월공제가 생겼어도 기본공제 자체는 이월되지 않습니다.
           </p>
           <p className="leading-relaxed">
@@ -193,7 +193,7 @@ export default function ArticleCryptoLossCarryforward() {
               <li className="flex gap-2">
                 <span className="font-bold flex-shrink-0">✓</span>
                 <span>
-                  <strong>본회의 통과 여부 확인</strong> — 재경위 의결 후 법사위와 본회의를 거쳐 공포되어야 확정됩니다.
+                  <strong>시행령·국세청 안내 확인</strong> — 결손금 신고 방법 등 세부 사항은 시행령과 국세청 안내로 정해집니다.
                 </span>
               </li>
             </ul>
@@ -203,8 +203,8 @@ export default function ArticleCryptoLossCarryforward() {
         {/* 면책 고지 */}
         <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-sm text-gray-500 leading-relaxed">
           본 글은 일반적인 정보 제공을 목적으로 작성되었으며 세무 조언이 아닙니다.
-          2026년 11월 30일 국회 재정경제기획위원회가 의결한 소득세법 개정안을 기준으로 작성했으며,
-          국회 본회의 의결과 공포 전까지 내용이 바뀔 수 있습니다.
+          2026년 12월 2일 국회 본회의를 통과한 소득세법 개정안을 기준으로 작성했으며,
+          시행령 등 하위 규정에 따라 세부 내용이 바뀔 수 있습니다.
           정확한 세금 처리는 세무 전문가에게 확인하시기 바랍니다.
         </div>
       </article>
